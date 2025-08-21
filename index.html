@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>µLearn STI Event Invitation</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+        background: linear-gradient(120deg, #4f46e5 50%, #9333ea 50%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.08);
+        padding: 30px;
+        border-radius: 25px;
+        max-width: 420px;
+        width: 100%;
+        text-align: center;
+        backdrop-filter: blur(15px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        animation: floatCard 4s ease-in-out infinite;
+    }
+
+    .logo {
+        max-width: 150px;
+        width: 100%;
+        height: 100;
+        margin-bottom: 20px;
+    }
+
+    h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 15px;
+        color: #ffcc00;
+    }
+
+    .details {
+        font-size: 1rem;
+        color: #f1f1f1;
+        line-height: 1.6;
+        margin-bottom: 25px;
+    }
+
+    .btn {
+        display: inline-block;
+        background: #ffcc00;
+        color: black;
+        padding: 12px 30px;
+        border-radius: 30px;
+        font-weight: bold;
+        text-decoration: none;
+        transition: 0.3s ease-in-out;
+    }
+
+    .btn:hover {
+        background: #ffd633;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(255, 204, 0, 0.6);
+    }
+
+    @keyframes floatCard {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-8px); }
+    }
+
+    @media (max-width: 500px) {
+        h1 { font-size: 1.7rem; }
+        .btn { padding: 10px 20px; }
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+<img src=https://s3.ap-south-1.amazonaws.com/cdn.mulearn/public/assets/%C2%B5Learn.png>
+    <h1>µLearn STI Meetup</h1>
+    <div class="details">
+        <p><strong>Date:</strong> 25 August 2025</p>
+        <p><strong>Time:</strong> 10:00 AM - 2:00 PM</p>
+        <p><strong>Venue:</strong> St. Thomas Institute for Science and Technology</p>
+    </div>
+    <a href="#" class="btn">RSVP Now</a>
+</div>
+
+</body>
+</html>
